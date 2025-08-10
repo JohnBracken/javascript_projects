@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Card List</title>
+  <style>
+
+  p {
+  font-family:Helvetica, Tahoma, Verdana, sans-serif;
+  font-size: 16px;
+  text-align: left;
+  line-height: 24px;
+  }
+
+  h1 {
+  font-family: Helvetica,Tahoma, Verdana, sans-serif;
+  text-align: center;
+  }
+
+  .tile {
+    margin: 0px;
+    padding: 0px;
+    height: 300px;
+    width: 300px;
+    border: 2px solid #AAAAAA;
+    opacity: 8;
+    background-color: #c4dde2;
+    font-size: 16px;
+    color: #040000;
+    text-align: center;
+    cursor: pointer;
+    perspective: 1000px;
+    overflow: hidden;
+  }
+
+  .tile h2 {
+    font-family: "Helvetica", sans-serif;
+  }
+
+  .tiles-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+  }
+
+  .tile-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+
+  .tile-front,
+  .tile-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .tile.flipped .tile-inner {
+    transform: rotateY(180deg);
+  }
+
+  .tile-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .tile-back {
+    background-color: #f8f8f8;
+    color: #0c0000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotateY(180deg);
+    padding: 1em;
+    box-sizing: border-box;
+  }
+
+  .tile-text{
+    word-wrap: break-word;     /* Allows breaking long words */
+    overflow-wrap: break-word; /* Also helps with breaking */
+    white-space: normal;       /* Allows line breaks */
+    font-size: clamp(0.8rem, 2vw, 1rem);
+  }
+
+  main {
+      max-width: 1600px;
+      margin: 20px auto;
+  }
+
+  .tag-line{
+     font-size: 20px;
+     text-align: center;
+  }
+
+
+  @media (min-width: 769px) {
+    .tile {
+      width: 350px;
+      height: 350px;
+    }
+  }
+
+  @media (max-width: 768px) {
+  .tile {
+    width: 90vw;
+    height: 90vw;   /* Make it a square tile — adjust as needed */
+    max-width: 400px; /* Optional cap on size */
+    margin: 10px 0;
+  }
+
+  .tile-inner {
+    height: 100%;
+  }
+
+  .tile-front,
+  .tile-back {
+    position: absolute;       /* Keep absolute so they stack & flip */
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    transform-style: preserve-3d;
+  }
+
+  .tile-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .tile.flipped .tile-inner {
+    transform: rotateY(180deg);
+  }
+
+  }
+
+  </style>
+</head>
+<body>
+<h1>Star Cards</h1>
+<p class="tag-line">Click or tap for details</p>
+
+<main>
+<section class="tiles-container" >
+</section>
+</main>
+<script src="./stars_tiles_v2.js"></script>
+</script>
+</body>
+</html>
+
