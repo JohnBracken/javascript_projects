@@ -1,0 +1,175 @@
+RANK,PROPER NAME,GREEK LETTER NAME,CLASS,DIST (LY),APP MAG,ABS MAG,RAD VEL (km/s),VEL (km/s),REMARKS
+1,Sirius,Alpha CMa,A1V,8.6,-1.46,1.43,-8.0,19.0,White dwarf companion
+2,Canopus,Alpha Car,F0II,309.0,-0.72,-5.6,21.0,25.0,X-rays from hot corona; may become neon white dwarf
+3,Rigil Kentaurus A,Alpha Cen A,G2V,4.36,-0.01,4.34,-23.0,33.0,"Companion Proxima Cen, 11.05 mag, M5.5V"
+4,Arcturus,Alpha Boo,K1.5III,37.0,-0.04,-0.30000000000000004,-5.0,122.0,High velocity
+5,Vega,Alpha Lyr,A0V,25.0,0.03,0.6000000000000001,-14.0,19.0,Dusty circumstellar disk
+6,Capella,Alpha Aur,G8III+G0III,43.0,0.08,-0.51,30.0,40.0,"Close binary, mags. 0.76 and 0.91"
+7,Rigel,Beta Ori,B8Iab,860.0,0.12,-7.0,21.0,21.0,Nearby double companion; fainter one more distant
+8,Procyon,Alpha CMi,F5IV-V,11.5,0.34,2.61,-3.0,21.0,White dwarf companion
+9,Achernar,Alpha Eri,B3Vpe,140.0,0.46,-2.7,16.0,26.0,"Rapid rotator, oblate"
+10,Hadar,Beta Cen,B1III,392.0,0.61,-4.8100000000000005,6.0,33.0,Close binary twins with more distant companion; Beta Cephei variable
+11,Betelgeuse,Alpha Ori,M2Iab,570.0,0.7000000000000001,-5.5,21.0,33.0,"Semi-regular variable, mag between 0.2 and 1.5l; distance might be high as 640 ly"
+12,Altair,Alpha Aql,A7V,16.7,0.77,2.22,-26.0,30.0,"Rapid rotator, oblate"
+13,Acrux A,Alpha Cru A,B0.5IV,325.0,1.3,-3.9,-11.0,20.0,"Mag uncertain, combined=0.8; by itself ranks 20th"
+14,Aldebaran,Alpha Tau,K5III,67.0,0.85,-0.7000000000000001,54.0,57.0,In front of Hyades
+15,Antares,Alpha Sco,M1.5Ib,550.0,0.96,-5.7,-3.0,35.0,Semi-reg variable by a few tenths of a mag; 0.5 mag dust abs.
+16,Spica,Alpha Vir,B1V+B4V,250.0,1.04,-3.38,1.0,19.0,Close binary; 0.03 mag variation from tidal oblateness
+17,Pollux,Beta Gem,K0III,34.0,1.1400000000000001,1.06,3.0,31.0,Nearest K giant
+18,Fomalhaut,Alpha PsA,A3V,25.0,1.16,1.73,7.0,15.0,Dusty circumstellar disk and a planet
+19,Deneb,Alpha Cyg,A2Ia,1425.0,1.25,-7.09,-5.0,6.0,One of the brightest class A supergiants; spectrum variable
+20,Mimosa,Beta Cru,B0.5III,280.0,1.25,-3.41,16.0,26.0,Beta Cep variable
+21,Regulus,Alpha Leo,B7V,79.0,1.35,-0.58,6.0,29.0,Binary red dwarf companion
+22,Adhara,Epsilon CMa,B2II,405.0,1.5,-4.0,27.0,27.0,Brightest star as seen in ultraviolet
+23,Castor,Alpha Gem,A1V+A5Vm,51.0,1.58,0.61,6.0,16.0,"Quadruple, with binary C (M1 Ve) sextuple; A and B magnitudes 1.93, 2.97; B class A2?"
+24,Gacrux,Gamma Cru,M3.5III,88.0,1.63,-0.52,21.0,40.0,Mild barium star
+25,Shaula,Lambda Sco,B1.5IV+B2,365.0,1.63,-3.6,-3.0,32.0,"Triple: AB abs mags -3.2, -2.5; Ab forming star; Aa Beta Cep variable"
+26,Bellatrix,Gamma Ori,B2III,245.0,1.6400000000000001,-2.7199999999999998,18.0,19.0,Slightly variable
+27,Elnath,Beta Tau,B7III,130.0,1.65,-1.37,9.0,35.0,Also Gamma Aurigae
+28,Miaplacidus,Beta Car,A2IV,111.0,1.6800000000000002,-1.98,-5.0,31.0,"With Atria, one of two brightest near SCP"
+29,Alnilam,Epsilon Ori,B0Ia,1340.0,1.7000000000000002,-6.6,26.0,26.0,Central Belt star
+30,Alnitak,Zeta Ori,O9.5Ibe+B0III,815.0,1.74,-5.5,16.0,17.0,Eastern Belt star; visual binary
+31,Al Nair,Alpha Gru,B7IV,101.0,1.74,-0.72,12.0,31.0,Rapid rotator
+32,Alioth,Epsilon UMa,A0p,81.0,1.77,-0.21,-9.3,16.0,Alpha-2 CVn magnetic star; Big Dipper; UMa cluster
+33,Regor,Gamma-2 Vel,WC8+O7.5e,1200.0,1.78,-6.3,35.0,40.0,"Wolf-Rayet, close binary; 0.3 mag dust absorption"
+34,Dubhe,Alpha UMa,K0III,124.0,1.79,-1.1,-9.0,27.0,F0V companion; Big Dipper; UMa cluster
+35,Mirfak,Alpha Per,F5Iab,590.0,1.79,-4.5,-2.0,31.0,Alpha Persei cluster
+36,Wezen,Delta CMa,F8Iab,1800.0,1.8399999999999999,-6.9,34.0,36.0,Rare yellow supergiant
+37,Kaus Australis,Epsilon Sgr,B9.5III,143.0,1.85,-1.38,-15.0,31.0,Possible circumstellar shell
+38,Alkaid,Eta UMa,B3V,101.0,1.8599999999999999,-0.59,-11.0,21.0,Big Dipper
+39,Avior,Epsilon Car,K3III+B2V,630.0,1.8599999999999999,-4.6,12.0,34.0,Unresolved binary; False Cross
+40,Girtab,Theta Sco,F1II,272.0,1.87,-2.73,1.0,3.0,Scorpius's southern limit
+41,Menkalinan,Beta Aur,A2IV,82.0,1.9,-0.1,-18.0,19.0,Eclipsing binary (partial)
+42,Atria,Alpha TrA,K3II-III,415.0,1.92,-3.61,-3.0,23.0,"Hybrid star; barium star; with Miaplacidus, one of two bright stars near SCP"
+43,Alhena,Gamma Gem,A0IV,105.0,1.9300000000000002,-0.6000000000000001,-12.0,16.0,Close binary
+44,Peacock,Alpha Pav,B2IV,183.0,1.94,-1.81,2.0,23.0,Close binary
+45,Delta Vel,Delta Vel,A1V,80.0,1.96,0.02,2.0,13.0,Multiple star; S. pole star in 9000 AD; False Cross
+46,Mirzam,Beta CMa,B1II-III,500.0,1.98,-3.94,34.0,34.0,Beta Cep variable
+47,Alphard,Alpha Hya,K3II-III,177.0,1.98,-1.7000000000000002,-4.0,10.0,Barium star
+48,Algieba,Gamma Leo,K1III+G7III,131.0,1.99,,-37.0,74.0,"Double, A and B mags 2.29, 3.55, uncertain; abs mags -0.72, 0.54; high velocity"
+49,Hamal,Alpha Ari,K2III,66.0,2.0,0.47000000000000003,-14.0,27.0,Somewhat low in metals
+50,Polaris,Alpha UMi,F7Ib-II,430.0,2.02,-3.58,-17.0,33.0,"N. pole star; Cepheid variable; triple, F7 dwarf close, F3 distant"
+51,Nunki,Sigma Sgr,B2.5V,225.0,2.02,-2.17,-11.0,21.0,Little Milk Dipper; Polaris probably a bit brighter
+52,Deneb Kaitos,Beta Cet,K0III,96.0,2.04,-0.30000000000000004,13.0,35.0,Bright X-ray source
+53,Saiph,Kappa Ori,B0.5Ia,720.0,2.06,-4.79,21.0,21.0,Oddly low carbon
+54,Alpheratz,Alpha And,B8IVp,97.0,2.06,-0.31,-12.0,30.0,Mercury-manganese star; spect binary
+55,Mizar,Zeta UMa,A2Vp+A7Vm,78.0,2.06,,-7.0,16.0,"Double, A and B mags 2.27, 3.95; abs mags 0.37, 2.05; each again double; with Alcor, sextuple; peculiar abundances; Big Dipper; UMa cluster"
+56,Menkent,Theta Cen,K0III,61.0,2.06,0.7000000000000001,1.3,65.0,Like Pollux; high velocity
+57,Mirach,Beta And,M0III,200.0,2.06,-1.87,0.30000000000000004,60.0,High velocity; distant faint companion
+58,Rasalhague,Alpha Oph,A5III,47.0,2.08,1.3,13.0,21.0,Faint close companion
+59,Kochab,Beta UMi,K4III,126.0,2.08,-0.86,17.0,18.0,"With Pherkad, a Guardian of the Pole; marginal barium star"
+60,Beta Gru,Beta Gru,M5III,170.0,2.1,-1.49,1.6,34.0,Irregular variable
+61,Algol,Beta Per,B8V,93.0,2.12,-0.15,4.0,4.0,Classic eclipsing binary
+62,Denebola,Beta Leo,A3V,36.0,2.14,1.92,-0.2,27.0,"Vega system, circumstellar dust"
+63,Almach,Gamma And,K3II+(B8V+A0V),355.0,2.16,,-12.0,36.0,"Classic vis. binary mags 2.26, 4.84; B also double, mags 5.1, 6.3; brighter spect binary; abs mag primary -2.92"
+64,Muhlifain,Gamma Cen,A1IV,130.0,2.17,,-5.5,36.0,"Binary, identical components ave 0.94"", 84 yr period, mags 2.8, 2.9; abs mags -0.2, -0.1"
+65,Sadr,Gamma Cyg,F8Ib,1500.0,2.2,-6.8,-8.0,9.0,Rich part of Milky Way; slightly variable
+66,Suhail,Lambda Vel,K4Ib-II,575.0,2.21,-4.02,18.0,29.0,High velocity; irregular variable
+67,Mintaka,Delta Ori,B0III+O9V,915.0,2.23,-5.3,16.0,16.0,Close binary; distant mag 6.5 class B2V companion
+68,Alphecca,Alpha CrB,A0V,75.0,2.23,0.43,1.7000000000000002,16.0,"""Gemma""; elipsing binary, G5 companion"
+69,Shedar,Alpha Cas,K0III,230.0,2.23,-2.0,-4.0,20.0,Possible dimmings
+70,Eltanin,Gamma Dra,K5III,148.0,2.23,-1.05,-28.0,28.0,"""Zenith star,"" from which aberration of starlight found"
+71,Naos,Zeta Pup,O5Ia,970.0,2.25,-5.4,-24.0,55.0,Runaway star from cluster Tr 10; rapid rotation
+72,Aspidiske,Iota Car,A8Ib,690.0,2.25,-4.42,13.0,27.0,"Other names: Scutulum, Tureis; False Cross"
+73,Caph,Beta Cas,F2III-IV,54.0,2.27,1.16,11.0,44.0,Delta Sct variable; close companion
+74,Eps Sco,Epsilon Sco,K2.5III,65.0,2.29,0.77,-2.5,63.0,High velocity
+75,Eps Cen,Epsilon Cen,B1III,375.0,2.3,-3.13,3.0,11.0,Beta Cep variable; faint companion
+76,Kakkab,Alpha Lup,B1.5III,550.0,2.3,-4.02,5.0,26.0,Beta Cep variable
+77,Eta Cen,Eta Cen,B1.5Ve,310.0,2.31,-2.73,-0.2,22.0,"Rapid rotator; ""Be"" star with surrounding disk"
+78,Dschubba,Delta Sco,B0.3IV,400.0,2.32,-3.6,-7.0,23.0,"""Be"" star now in outburst"
+79,Merak,Beta UMa,A1V,79.0,2.37,0.43,-12.0,16.0,"Vega system, circumstellar dust; Big Dipper; UMa cluster"
+80,Ankaa,Alpha Phe,K0III,77.0,2.39,0.52,75.0,88.0,High velocity; low-mass companion
+81,Enif,Epsilon Peg,K2Ib,670.0,2.39,-4.18,5.0,30.0,Giant flare?
+82,Kappa Sco,Kappa Sco,B1.5III,450.0,2.41,-3.4,-14.0,22.0,Close binary; Beta Cep variable
+83,Scheat,Beta Peg,M2.5II-III,200.0,2.42,-1.51,9.0,68.0,Irregular variable to bright 3rd mag
+84,Sabik,Eta Oph,A2V+A3V,84.0,2.43,,-0.9,13.0,"Binary mag 3.0, 3.5; abs mag 0.9, 1.4"
+85,Phecda,Gamma UMa,A0Ve,84.0,2.44,0.39,-13.0,18.0,"Rapid rotator, Ae (emission) star; spect binary; Big Dipper; UMa cluster"
+86,Alderamin,Alpha Cep,A7V,49.0,2.44,1.56,-10.0,15.0,Rapid rotator; unusually active X-ray emitter
+87,Aludra,Eta CMa,B5Ia,3200.0,2.45,-7.5,41.0,54.0,Distance poor; strong wind
+88,Gienah Cygni,Epsilon Cyg,K0III,72.0,2.46,0.74,-11.0,52.0,Distant dim companion
+89,Gamma Cas,Gamma Cas,B0IVpe,549.0,2.47,-4.0,-7.0,21.0,"Classic ""Be"" (emission) star; unpredictably variable; can be much brighter"
+90,Markab,Alpha Peg,B9V,140.0,2.49,-0.67,-3.5,16.0,"Known for ""normality""; also classed as giant"
+91,Graffias,Beta Sco,B1V+B2V,530.0,2.5,,-2.0,23.0,"Binary, mags 2.62, 4.92; abs mags -4.10, -1.80, 0.7 mag interstellar abs"
+92,Markeb,Kappa Vel,B2IV-V,540.0,2.5,-3.7800000000000002,22.0,25.0,Spect binary; False Cross
+93,Menkar,Alpha Cet,M1.5III,220.0,2.5300000000000002,-1.62,-26.0,37.0,Irregular variable
+94,Zeta Cen,Zeta Cen,B2.5IV,385.0,2.55,-2.84,6.5,41.0,Spect binary
+95,Zeta Oph,Zeta Oph,O9.5V,460.0,2.56,-4.27,-15.0,24.0,1.1 mag dust extinction; runaway star
+96,Zosma,Delta Leo,A4V,58.0,2.56,1.28,-20.0,26.0,Delta Sct variable
+97,Arneb,Alpha Lep,F0Ib,1300.0,2.58,-5.5600000000000005,24.0,25.0,Nitrogen-enhanced; state of rapid evolution
+98,Gienah,Gamma Crv,B8IIIpHgMn,165.0,2.59,-0.93,-4.2,39.0,Mercury-manganese star
+99,Izar,Epsilon Boo,K0II-III+A2V,205.0,2.59,,-17.0,21.0,"Double, abs mags -1.3, 1.1; distance, vis mags uncertain"
+100,Delta Cen,Delta Cen,B2IV,395.0,2.6,-3.2,11.0,29.0,"""Be"" emission (shell) star"
+101,Zubeneschamali,Beta Lib,B8V,160.0,2.61,-0.84,-35.0,42.0,Traditionally reputed to be green.
+102,Ascella,Zeta Sgr,A2III+A4IV,89.0,2.61,,22.0,22.0,"Close binary, mags 3.26, 3.47, abs mags 1.08, 1.29, 21 yr orbit."
+103,Theta Aur,Theta Aur,A0pSi,173.0,2.62,-1.01,30.0,36.0,Alpha-2 CVnmagnetic star; Binary with solar companion
+104,Phact,Alpha Col,B7IVe,270.0,2.64,-1.94,35.0,36.0,"""Be"" (emission) star"
+105,Sheratan,Beta Ari,A5V,60.0,2.64,1.33,-1.9,13.0,Spect binary
+106,Kraz,Beta Crv,G5II,140.0,2.65,-0.51,-7.6,14.0,Possible weak barium star
+107,Unukalhai,Alpha Ser,K2III,73.0,2.65,0.89,0.7000000000000001,15.0,X-ray emitter; strong carbon
+108,Beta Lup,Beta Lup,B2III,524.0,2.68,-3.41,6.2,39.0,Beta Cephei variable
+109,Ruchbah,Delta Cas,A5III-IV,99.0,2.68,0.26,6.7,44.0,Eclipsing binary (partial)
+110,Muphrid,Eta Boo,G0IV,37.0,2.68,2.41,-0.1,20.0,Super metal-rich; hot corona
+111,Lesath,Upsilon Sco,B2IV,520.0,2.69,-3.38,8.0,24.0,"Possible ""Be"" emisison star"
+112,Alpha Mus,Alpha Mus,B2IV-V,305.0,2.69,-2.3,13.0,23.0,Beta Cep variable
+113,Mu Vel,Mu Vel,G5III+G2V,116.0,2.69,-0.06,6.2,15.0,"Mags 2.8, 5.7, uncertain; Double, abs mags 0.1, 3.0; giant flare"
+114,Al Kab,Iota Aur,K3II,510.0,2.69,-3.89,18.0,22.0,X-ray hybrid star
+115,Pi Pup,Pi Pup,K3Ib,925.0,2.7,-4.87,16.0,23.0,In cluster Col 132; 0.3 mag interstellar abs.
+116,Kaus Media,Delta Sgr,K3III,305.0,2.7,-2.16,-20.0,29.0,Possible conmpanion(s); weak barium star
+117,Tarazed,Gamma Aql,K3II,460.0,2.7199999999999998,-3.03,-2.1,11.0,X-ray hybrid star
+118,Porrima,Gamma Vir,F0V+F0V,38.0,2.74,,-20.0,26.0,"indentical double, mags 3.48, 3.53; abs mag 3.13, 3.18"
+119,Al Dhibain Prior,Eta Dra,G8III,88.0,2.74,0.59,-14.0,16.0,9th mag K1 dwarf companion
+120,Yed Prior,Delta Oph,M0.5III,170.0,2.74,-0.85,-20.0,42.0,Iron-rich; non-variable standard
+121,Iota Cen,Iota Cen,A2V,59.0,2.75,1.48,0.1,30.0,Measured as bright as 2.70; dusty disk
+122,Zubenelgenubi,Alpha-2 Lib,A3IV,77.0,2.75,0.88,-10.0,17.0,Double; Alpha-1 5th mag F4 dwarf naked-eye companion
+123,Theta Car,Theta Car,B0Vp,440.0,2.76,3.11,24.0,28.0,Silicon star; brightest blue straggler
+124,Nair al Saif,Iota Ori,O9III,1300.0,2.77,-5.6,22.0,22.0,Odd spect. binary; origin of runaway stars Mu Col and AE Aur
+125,Kornephoros,Beta Her,G7III,148.0,2.77,-0.51,-26.0,33.0,X-ray emission; spect. binary
+126,Cebalrai,Beta Oph,K2III,82.0,2.77,0.77,-12.0,20.0,Subtle pulsations; spotted rotator; guide to Poniatowski's Bull
+127,Gamma Lup,Gamma Lup,B2IV,421.0,2.7800000000000002,-3.05,2.3,22.0,"Spect. double, with B4V, 0.19 mag int. abs. 0.19 mag"
+128,Cursa,Beta Eri,A3III,89.0,2.79,0.61,-9.2,17.0,Possible large flashes
+129,Rastaban,Beta Dra,G2Ib-II,362.0,2.79,-2.43,-20.0,22.0,Double; should be Cepheid but isn't.
+130,Delta Cru,Delta Cru,B2IV,364.0,2.8,-2.47,22.0,30.0,Fast rotator; Beta Cephei star
+131,Beta Hyi,Beta Hyi,G2IV,24.4,2.8,3.43,23.0,83.0,High velocity; south pole star 150 BC
+132,Cor Caroli,Alpha CVn,Aop,110.0,2.81,0.17,-3.3,39.0,"Double, mags=2.9, 5.6, abs mags=0.26, 2.96; Alpha-2 magnetic"
+133,Tureis,Rho Pup,F6II,63.0,2.81,1.3900000000000001,46.0,47.0,Brightest Delta Sct star
+134,Zeta Her,Zeta Her,G0IV+G7V,35.0,2.81,2.64,70.0,76.0,"Double, mags 2.90, 5.53, abs mags 2.73, 5.36; high velocity"
+135,Kaus Borealis,Lambda Sgr,K1III,77.0,2.81,0.9400000000000001,42.0,48.0,Modest X-ray source
+136,Al Niyat,Tau Sco,B0V,430.0,2.8200000000000003,-2.9699999999999998,2.0,15.0,Slow rotator (or pole-on)
+137,Algenib,Gamma Peg,B2IV,333.0,2.83,-2.21,4.1,6.2,Beta Cep star; slow rotator (or pole-on)
+138,Vindemiatrix,Epsilon Vir,G8III,102.0,2.83,0.35000000000000003,-14.0,43.0,Strong X-ray source
+139,Nihal,Beta Lep,G5II,159.0,2.84,-0.6000000000000001,-14.0,24.0,Odd companion; chemically peculiar
+140,Zeta Per,Zeta Per,B1Iab,980.0,2.85,-5.6,20.0,25.0,1.06 mag interstellar abs; two companions
+141,Beta TrA,Beta TrA,F2III,40.0,2.85,2.4,0.4,26.0,Really a dwarf
+142,Beta Ara,Beta Ara,K3Ib-II,603.0,2.85,-3.48,-0.4,23.0,Super metal-rich
+143,Alpha Hyi,Alpha Hyi,F0V,71.0,2.86,1.16,7.0,28.0,South pole star 2900 BC
+144,Alpha Tuc,Alpha Tuc,K3III,199.0,2.86,-1.06,42.0,48.0,Spectroscopic double
+145,Alcyone,Eta Tau,B7III,430.0,2.87,-2.83,10.0,31.0,"Brightest of Pleiades ""Be"" (emission) star"
+146,Delta Cyg,Delta Cyg,B9.5IV+F1V,171.0,2.87,-0.74,-20.0,26.0,"Double star, mags 2.9, 6.3, combined uncertain"
+147,Deneb Algedi,Delta Cap,AmV,39.0,2.87,2.51,-6.3,23.0,Eclipsing binary; metallic-line Delta Scuti star
+148,Tejat,Mu Gem,M3III,232.0,2.88,-1.38,55.0,69.0,Variable by 25%; high velocity
+149,Epsilon Per,Epsilon Per,B0.5V,538.0,2.89,-3.58,1.0,21.0,Beta Cephei star; 0.38 mag dust absorption
+150,Pi Sco,Pi Sco,B1V+B2V,520.0,2.89,-3.38,-3.0,19.0,Spectroscopic double; distance from luminosity; 1/4 mag dust absorption
+151,Al Niyat,Sigma Sco,B2III+O9V,735.0,2.89,-3.38,-0.4,22.0,Spectroscopic double; 1.3 mag dust absorption
+152,Gamma TrA,Gamma TrA,A1V,183.0,2.89,-0.85,-3.0,20.0,Chemically peculiar; rapid rotator
+153,Albaldah,Pi Sgr,F2II,440.0,2.89,-2.76,-9.8,26.0,Two close companions
+154,Gomeisa,Beta CMi,B8Ve,170.0,2.9,-0.6900000000000001,22.0,27.0,"""Be"" (emission) star"
+155,Sadalsuud,Beta Aqr,G0Ib,610.0,2.91,-3.46,6.5,22.0,Rare mid-temperature supergiant; loosly related to Enif and Sadalmelik
+156,Gamma Per,Gamma Per,G8III+A2V,218.0,2.93,-1.2,2.5,2.8,"Second brightest eclipsing binary, partial, 14.6 yr period"
+157,Tau Pup,Tau Pup,K1III,182.0,2.93,-0.8,36.0,42.0,"Spectroscopic double, 2.9-yr period"
+158,Matar,Eta Peg,G2II-III,215.0,2.94,-1.15,4.3,10.0,Quadruple star
+159,Alpha Ara,Alpha Ara,B2Ve,267.0,2.95,-1.94,0.0,29.0,B-emission shell star
+160,Algorab,Delta Crv,B9.5V,88.0,2.95,0.8,9.0,33.0,Attractive binary
+161,Upsilon Car,Upsilon Car,A6Ib+B3-4IV,1250.0,2.95,,14.0,53.0,"Binary, dist. from spectral classes; mags 3.02, 6.03; abs mags -5.0, -2.5; 0.35 mag dust abs."
+162,Zaurak,Gamma Eri,M0.5III,221.0,2.95,-1.21,62.0,74.0,Slightly variable; high velocity
+163,Sadalmelik,Alpha Aqr,G2Ib,760.0,2.96,-3.88,7.5,24.0,Rare yellow supergiant; hybrid star
+164,Algenubi,Epsilon Leo,G1II,250.0,2.98,-1.45,4.3,17.0,Cepheid-like pulsations of 0.1 mag
+165,Mebsuta,Epsilon Gem,G8Ib,900.0,2.98,-4.23,9.9,21.0,Frequently occulted by Moon; possible companion
+166,Deneb Okab Aus,Zeta Aql,A0V,83.0,2.99,0.96,-25.0,25.0,Very rapid rotation
+167,Almaaz,Epsilon Aur,F0Iae,2000.0,2.99,-6.9,-2.5,7.0,"Weird eclipsing binary, 27 yr period; 1.0 mag interstellar abs"
+168,Alnasl,Gamma-2 Sgr,K0III,96.0,2.99,0.64,22.0,34.0,Gateway to Cepheid W Sgr
+169,Zeta Tau,Zeta Tau,B2IIIpe,420.0,3.0,-2.5300000000000002,20.0,22.0,Classic B-emission star
+170,Beta Tri,Beta Tri,A5III,124.0,3.0,0.09,9.9,30.0,Really a dwarf; close sunlike companion
+171,Gamma Hydrae,Gamma Hya,G8III,132.0,3.0,-0.04,-5.4,16.0,A star in transition
+172,Minkar,Epsilon Crv,K2.5III,303.0,3.0,-1.8399999999999999,4.9,32.0,Somewhat metal-rich
+173,Rigil Kentaurus B,Alpha Cen B,K1V,4.36,1.33,5.68,-23.0,33.0,Combined magnitude -0.29; by itself would rank 21st
+174,Acrux B,Alpha Cru B,B1V,325.0,1.8,-3.4,-6.0,18.0,"Mag uncertain, combined=0.8; by itself ranks 30th"

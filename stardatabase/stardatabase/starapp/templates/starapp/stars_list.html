@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stars List</title>
+</head>
+<body>
+    <h1>Stars</h1>
+    <table border="1">
+        <tr>
+            <th>Rank</th>
+            <th>Proper Name</th>
+            <th>Greek Letter Name</th>
+            <th>Class</th>
+            <th>Distance (ly)</th>
+        </tr>
+        {% for star in stars %}
+        <tr>
+            <td>{{ star.rank }}</td>
+            <td>{{ star.proper_name }}</td>
+            <td>{{ star.greek_letter_name }}</td>
+            <td>{{ star.class_field }}</td>
+            <td>{{ star.dist_ly }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
